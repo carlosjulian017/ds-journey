@@ -1,1 +1,1 @@
-riesgo_por_trade=1.0
+riesgo_por_trade=0.5
